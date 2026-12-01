@@ -1,0 +1,17 @@
+Package: wifi-chat
+Version: 1.0.11
+Architecture: all
+Maintainer: Usuario <usuario@localhost>
+Depends: python3
+Recommends: libnotify-bin
+Filename: pool/wifi-chat_1.0.11_all.deb
+Size: 83264
+MD5sum: c14c4cf4a7e6a61a6c8d39b2870690e5
+SHA1: 0ee1300f7c5506473a23bac1c7d16cb9c0835398
+SHA256: 24616e42e02a003fbbd808f352d4241911cbc470de3d33f33cdeed126e73de0a
+Section: net
+Priority: optional
+Description: C.V.D - Chat P2P estilo Discord por Wi-Fi (sin servidor)
+ Aplicacion de mensajeria P2P por red local Wi-Fi con grupos, archivos,
+ reacciones, menciones, estados, amigos, bloqueos y temas personalizables.
+
